@@ -1,7 +1,5 @@
 # 作成したアプリ一覧
 
-詳しくは [projects-index.md](projects-index.md) を参照
-
 全 52 件。タイトルが主リンク、「Repo」は GitHub、「Web」は公開ページ。
 
 ## 天気図・数値予報
@@ -16,7 +14,7 @@
 | [week_forecast_charts](https://masauehr.github.io/week_forecast_charts/) | 週間〜2週間予報用の天気図（アンサンブル平均・平年偏差・階級確率。標準版・画用紙版） | [Repo](https://github.com/masauehr/week_forecast_charts) | [開く](https://masauehr.github.io/week_forecast_charts/) |
 | [long_range_charts](https://masauehr.github.io/long_range_charts/) | 1か月以上の長期予報用の統計図（NOAA CFSv2の平年偏差・三分位確率・SST・循環指標） | [Repo](https://github.com/masauehr/long_range_charts) | [開く](https://masauehr.github.io/long_range_charts/) |
 | [weather_chart_vlm](https://masauehr.github.io/weather_chart_vlm/webui/index.html) | 天気図・衛星画像をVLMで解説（日次更新） | [Repo](https://github.com/masauehr/weather_chart_vlm) | [開く](https://masauehr.github.io/weather_chart_vlm/webui/index.html) |
-| [gpv_lab](https://github.com/masauehr/gpv_lab) | 数値予報GPV（気象庁GRIB2）の中身を確認しながら取得・可視化（京大RISHから取得し、pygribとwgrib2で読み比べ。NetCDF変換の突き合わせ・検査ノートブック） | [Repo](https://github.com/masauehr/gpv_lab) | - |
+| [gpv_lab](https://masauehr.github.io/gpv_lab/) | 数値予報GPV（気象庁GRIB2）の中身を確認しながら取得・可視化（京大RISHから取得し、pygribとwgrib2で読み比べ。NetCDF変換の突き合わせ・検査ノートブック。公開サンプルはNOAA GFSの領域の分布図・数値・CSVを事前生成した静的版） | [Repo](https://github.com/masauehr/gpv_lab) | [開く](https://masauehr.github.io/gpv_lab/) |
 
 ## 気象データ・ビューア
 
