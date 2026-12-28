@@ -30,7 +30,7 @@
 | [dry_route](https://dry-route.onrender.com/) | 濡れない経路ナビ（降水ナウキャスト×OSRM） | [Repo](https://github.com/masauehr/dry_route) | [開く](https://dry-route.onrender.com/)<br>[Google Cloud版](https://dry-route-1006853881069.asia-northeast1.run.app/) |
 | [jma_navigator](https://jma-navigator.onrender.com/) | 気象庁HP案内アシスタント | [Repo](https://github.com/masauehr/jma_navigator) | [開く](https://jma-navigator.onrender.com/) |
 | [typhoon_forecast_viewer](https://github.com/masauehr/typhoon_forecast_viewer) | 台風予報円・進路線のスマホ向けビューア（雛形のみ・未実装） | [Repo](https://github.com/masauehr/typhoon_forecast_viewer) | - |
-| [okinawa_climate_lab](https://masauehr.github.io/okinawa_climate_lab/) | 沖縄4地点の熱帯夜の長期変化（1966〜2025年・気象庁の観測値） | [Repo](https://github.com/masauehr/okinawa_climate_lab) | [開く](https://masauehr.github.io/okinawa_climate_lab/) |
+| [okinawa_climate_lab](https://masauehr.github.io/okinawa_climate_lab/) | 沖縄4地点の真夏日と熱帯夜の長期変化（1966〜2025年・気象庁の観測値） | [Repo](https://github.com/masauehr/okinawa_climate_lab) | [開く](https://masauehr.github.io/okinawa_climate_lab/) |
 | [beachball_decoder](https://masauehr.github.io/beachball_decoder/) | 震源球を直感的な図へ変換（ブロック図・地表初動マップ。ブラウザ版・Python版） | [Repo](https://github.com/masauehr/beachball_decoder) | [開く](https://masauehr.github.io/beachball_decoder/) |
 | [lichens](https://masauehr.github.io/lichens/) | 地衣類フォトマップ（写真アプリから自動抽出し地図で公開） | [Repo](https://github.com/masauehr/lichens) | [開く](https://masauehr.github.io/lichens/) |
 | [map_registry](https://masauehr.github.io/map_registry/) | 申請制・承認制の地図登録システム | [Repo](https://github.com/masauehr/map_registry) | [開く](https://masauehr.github.io/map_registry/) |
