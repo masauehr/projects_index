@@ -33,6 +33,9 @@ def build_md(data, title, intro="", intro_file=""):
         lines += [f"## {cat}", "", "| 名前 | 内容 | Repo | Web |", "|---|---|---|---|"]
         for p in items:
             web = f"[開く]({p['pages']})" if p.get("pages") else "-"
+            # 同じアプリの別の公開先（links）はWeb欄に並べる
+            for link in p.get("links", []):
+                web += f" / [{link['label']}]({link['url']})"
             if p.get("repo"):
                 main = p.get("pages") or repo_url(owner, p)
                 lines.append(f"| [{p['title']}]({main}) | {p['desc']} | [Repo]({repo_url(owner, p)}) | {web} |")
@@ -56,11 +59,16 @@ def build_html(data, title):
         for p in items:
             main = p.get("pages") or repo_url(owner, p)
             badge = '<span class="badge">Web</span>' if p.get("pages") else ""
+            # 同じアプリの別の公開先（links）
+            extra = "".join(
+                f' <a class="repo" href="{e(x["url"])}" target="_blank" rel="noopener noreferrer">{e(x["label"])}</a>'
+                for x in p.get("links", [])
+            )
             cards.append(
                 f'<li data-s="{e((p["title"] + p["desc"]).lower())}">'
                 f'<a class="main" href="{e(main)}" target="_blank" rel="noopener noreferrer">{e(p["title"])}{badge}</a>'
                 f'<p>{e(p["desc"])}</p>'
-                f'<a class="repo" href="{e(repo_url(owner, p))}" target="_blank" rel="noopener noreferrer">GitHub</a></li>'
+                f'<a class="repo" href="{e(repo_url(owner, p))}" target="_blank" rel="noopener noreferrer">GitHub</a>{extra}</li>'
             )
         sections.append(f"<section><h2>{e(cat)}</h2><ul>{''.join(cards)}</ul></section>")
     return f"""<!doctype html>

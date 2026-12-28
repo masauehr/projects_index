@@ -33,6 +33,7 @@ GitHub のプロフィール（`github.com/masauehr`）上部には、プロフ�
 - 新しい public リポジトリを作ったら `projects.json` に追加する（載せ忘れ防止）
 - private リポジトリを public にしたときも追加する。逆に private 化したら `projects.json` から**必ず外す**
 - フォルダ名とリポジトリ名が違うもの（例: `mobile_app` → `iphone-weather-app`）は、`repo` に GitHub 側の名前を書く
+- 同じアプリを別の場所にも公開しているときは `links`（`[{"label": "...", "url": "..."}]`）を足す。Web欄に並ぶ（例: dry_route の Google Cloud 版。お試し期間が終わって停止したら外す）
 - `pages` は**実際に画面が開くURL**を書く。ルートに `index.html` が無いサイト（例: `weather_chart_vlm` は `webui/index.html`）はファイルまで指定する。画面が無いデータ配信用（例: `taiwan-radar-frames`）は `pages` を付けず GitHub リポジトリへリンクする。追加時は URL を実際に開いて確認する
 - ツール類（共通部品・MCP補助など）と、公開アプリのないもの・作成中のものは公開一覧に載せない方針
 - 各プロジェクトの README は育つので、`desc`（内容欄）が古くならないよう定期的に読み直して実態に合わせる（2026-11-15 に公開19件・private19件の説明を README に合わせて更新。例: tenkizu は GSM だけでなく ECMWF・断面図・エマグラムまで含む）
