@@ -35,7 +35,7 @@ def build_md(data, title, intro="", intro_file=""):
             web = f"[開く]({p['pages']})" if p.get("pages") else "-"
             # 同じアプリの別の公開先（links）はWeb欄に並べる
             for link in p.get("links", []):
-                web += f" / [{link['label']}]({link['url']})"
+                web += f"<br>[{link['label']}]({link['url']})"
             if p.get("repo"):
                 main = p.get("pages") or repo_url(owner, p)
                 lines.append(f"| [{p['title']}]({main}) | {p['desc']} | [Repo]({repo_url(owner, p)}) | {web} |")
@@ -61,14 +61,14 @@ def build_html(data, title):
             badge = '<span class="badge">Web</span>' if p.get("pages") else ""
             # 同じアプリの別の公開先（links）
             extra = "".join(
-                f' <a class="repo" href="{e(x["url"])}" target="_blank" rel="noopener noreferrer">{e(x["label"])}</a>'
+                f'<a class="repo" href="{e(x["url"])}" target="_blank" rel="noopener noreferrer">{e(x["label"])}</a>'
                 for x in p.get("links", [])
             )
             cards.append(
                 f'<li data-s="{e((p["title"] + p["desc"]).lower())}">'
                 f'<a class="main" href="{e(main)}" target="_blank" rel="noopener noreferrer">{e(p["title"])}{badge}</a>'
                 f'<p>{e(p["desc"])}</p>'
-                f'<a class="repo" href="{e(repo_url(owner, p))}" target="_blank" rel="noopener noreferrer">GitHub</a>{extra}</li>'
+                f'<div class="links"><a class="repo" href="{e(repo_url(owner, p))}" target="_blank" rel="noopener noreferrer">GitHub</a>{extra}</div></li>'
             )
         sections.append(f"<section><h2>{e(cat)}</h2><ul>{''.join(cards)}</ul></section>")
     return f"""<!doctype html>
@@ -86,7 +86,8 @@ input{{width:100%;box-sizing:border-box;padding:10px;font-size:1rem;border:1px s
 ul{{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}}
 li{{background:var(--card);border-radius:10px;padding:10px 12px}}
 li p{{margin:.2rem 0 .4rem;color:var(--sub);font-size:.9rem}}
-a{{color:var(--ac);text-decoration:none}} a.main{{font-weight:600}} a.repo{{font-size:.85rem}}
+a{{color:var(--ac);text-decoration:none}} a.main{{font-weight:600}} a.repo{{font-size:.85rem;border:1px solid var(--sub);border-radius:6px;padding:2px 10px}}
+.links{{display:flex;flex-wrap:wrap;gap:14px}}
 .badge{{margin-left:6px;font-size:.7rem;border:1px solid var(--ac);border-radius:4px;padding:0 4px}}
 </style>
 </head>

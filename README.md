@@ -27,7 +27,7 @@
 | [taiwan-radar-frames](https://github.com/masauehr/taiwan-radar-frames) | 台湾レーダー・地上観測の過去3時間分の静的配信（cron-job.org+Actions、台湾系アプリの共通データ） | [Repo](https://github.com/masauehr/taiwan-radar-frames) | - |
 | [m5_mini_weather](https://masauehr.github.io/m5_mini_weather/web/graph.html) | M5Stack CoreS3+ENV IIIによる自宅のミニ気象観測（2026-11-29開始。気温・湿度・気圧を気象庁アメダスと比較するグラフを1時間ごとに自動更新。将来は防水化） | [Repo](https://github.com/masauehr/m5_mini_weather) | [開く](https://masauehr.github.io/m5_mini_weather/web/graph.html) |
 | [kaiyo_sokuho_viewer](https://kaiyo-sokuho-viewer.onrender.com/) | 海況ビューア（気象庁の波浪・水温・海流図、海保の海流GIS・海底地形を重畳） | [Repo](https://github.com/masauehr/kaiyo_sokuho_viewer) | [開く](https://kaiyo-sokuho-viewer.onrender.com/) |
-| [dry_route](https://dry-route.onrender.com/) | 濡れない経路ナビ（降水ナウキャスト×OSRM） | [Repo](https://github.com/masauehr/dry_route) | [開く](https://dry-route.onrender.com/) / [Google Cloud版](https://dry-route-1006853881069.asia-northeast1.run.app/) |
+| [dry_route](https://dry-route.onrender.com/) | 濡れない経路ナビ（降水ナウキャスト×OSRM） | [Repo](https://github.com/masauehr/dry_route) | [開く](https://dry-route.onrender.com/)<br>[Google Cloud版](https://dry-route-1006853881069.asia-northeast1.run.app/) |
 | [jma_navigator](https://jma-navigator.onrender.com/) | 気象庁HP案内アシスタント | [Repo](https://github.com/masauehr/jma_navigator) | [開く](https://jma-navigator.onrender.com/) |
 | [typhoon_forecast_viewer](https://github.com/masauehr/typhoon_forecast_viewer) | 台風予報円・進路線のスマホ向けビューア（雛形のみ・未実装） | [Repo](https://github.com/masauehr/typhoon_forecast_viewer) | - |
 | [okinawa_climate_lab](https://masauehr.github.io/okinawa_climate_lab/) | 沖縄4地点の熱帯夜の長期変化（1966〜2025年・気象庁の観測値） | [Repo](https://github.com/masauehr/okinawa_climate_lab) | [開く](https://masauehr.github.io/okinawa_climate_lab/) |
